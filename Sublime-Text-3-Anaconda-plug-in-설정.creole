@@ -1,0 +1,9 @@
+{{{
+/*
+    Anaconda user settings
+*/
+{
+    "anaconda_linting": false,
+    "swallow_startup_errors": true
+}
+}}}
