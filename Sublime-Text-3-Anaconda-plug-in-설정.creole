@@ -1,3 +1,4 @@
+# Anaconda Plug-in 사용시 jsonserver.py 관련 에러 메시지 및 linting 관련 설정
 {{{
 /*
     Anaconda user settings
